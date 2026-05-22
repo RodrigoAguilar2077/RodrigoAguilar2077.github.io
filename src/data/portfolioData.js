@@ -14,33 +14,50 @@ export const portfolioData = {
   },
   skills: [
     {
-      category: "Lenguajes",
+      category: "Languages",
       items: [
-        { name: "JavaScript", level: "Avanzado" },
-        { name: "Dart", level: "Intermedio" },
-        { name: "Python", level: "Avanzado" }
+        { name: "HTML5", color: "#E34F26", icon: "html5" },
+        { name: "CSS3", color: "#1572B6", icon: "css3" },
+        { name: "JavaScript", color: "#F7DF1E", textDark: true, icon: "javascript" },
+        { name: "Java", color: "#ED8B00", icon: "java" },
+        { name: "Python", color: "#3776AB", icon: "python" },
+        { name: "Kotlin", color: "#7F52FF", icon: "kotlin" },
+        { name: "Dart", color: "#0175C2", icon: "dart" }
       ]
     },
     {
-      category: "Frontend & Móvil",
+      category: "Frameworks",
       items: [
-        { name: "React", level: "Avanzado" },
-        { name: "Flutter", level: "Intermedio" },
-        { name: "TailwindCSS", level: "Avanzado" }
+        { name: "React", color: "#61DAFB", textDark: true, icon: "react" },
+        { name: "Flutter", color: "#02569B", icon: "flutter" },
+        { name: "TailwindCSS", color: "#06B6D4", icon: "tailwindcss" },
+        { name: "Bootstrap", color: "#7952B3", icon: "bootstrap" },
+        { name: "Vue.js", color: "#4FC08D", icon: "vuejs" },
+        { name: "Node.js", color: "#339933", icon: "nodejs" }
       ]
     },
     {
-      category: "Backend & Cloud",
+      category: "Databases",
       items: [
-        { name: "Node.js", level: "Avanzado" },
-        { name: "Firebase", level: "Avanzado" }
+        { name: "MySQL", color: "#4479A1", icon: "mysql" },
+        { name: "PostgreSQL", color: "#4169E1", icon: "postgresql" },
+        { name: "MongoDB", color: "#47A248", icon: "mongodb" },
+        { name: "Firebase", color: "#FFCA28", textDark: true, icon: "firebase" }
       ]
     },
     {
-      category: "Herramientas & Hardware",
+      category: "IDE",
       items: [
-        { name: "Git", level: "Avanzado" },
-        { name: "IoT Integration", level: "Intermedio" }
+        { name: "Android Studio", color: "#3DDC84", icon: "androidstudio" },
+        { name: "Visual Studio Code", color: "#007ACC", icon: "vscode" }
+      ]
+    },
+    {
+      category: "Other Tools and Technologies",
+      items: [
+        { name: "Git", color: "#F05032", icon: "git" },
+        { name: "GitHub", color: "#6e40c9", icon: "github" },
+        { name: "Figma", color: "#F24E1E", icon: "figma" }
       ]
     }
   ],
@@ -53,7 +70,7 @@ export const portfolioData = {
       tags: ["React", "Node.js", "TailwindCSS", "IoT"],
       link: "https://github.com/rodrigo-aguilar/smarthome-iot",
       demo: "https://smarthome-iot.example.com",
-      image: "smarthome_iot_dashboard" // We will generate an image or use standard visual patterns
+      image: "smarthome_iot_dashboard"
     },
     {
       id: 2,
